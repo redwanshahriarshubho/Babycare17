@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shishu Care - Our Blog | Dhaka Daycare Insights</title>
+    <meta name="description" content="Read Shishu Care's blog: Parenting tips, Dhaka family activities, and Bengali child development stories.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'sky-blue': '#0ea5e9',  // Primary accent
+                    'sky-blue-dark': '#0284c7',  // Hover variant
+                    'bd-black': '#000000',
+                    'bd-white': '#FFFFFF',
+                    'bd-gray': '#4B5563',
+                    'bd-light-gray': '#D1D5DB'
+                },
+                fontFamily: {
+                    'heading': ['Fredoka', 'sans-serif'],  // Stylish, bold
+                    'body': ['Montserrat', 'sans-serif']   // Clean, bigger
+                },
+                fontSize: {
+                    'super-big': '3rem',  // For hero titles (bigger!)
+                    'big': '2.5rem'       // Subheadings
+                }
+            }
+        }
+    }
+</script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bd-white text-bd-black font-body antialiased">
+
+    <!-- Spinner -->
+    <div id="spinner" class="fixed inset-0 bg-bd-white flex items-center justify-center z-50 animate-spin-slow">
+        <div class="w-16 h-16 border-4 border-bd-gray border-t-bd-black rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="container mx-auto px-4 border-b border-bd-gray bg-bd-light-gray hidden lg:block py-2 rounded-tr-xl">
+        <div class="flex justify-between items-center">
+            <div class="flex space-x-4 text-sm">
+                <span class="flex items-center"><i class="fas fa-map-marker-alt mr-1 text-bd-gray"></i> <a href="#" class="text-bd-black hover:text-bd-gray">Dhaka, Bangladesh</a></span>
+                <span class="flex items-center"><i class="fas fa-envelope mr-1 text-bd-gray"></i> <a href="mailto:info@shishucare.bd" class="text-bd-black hover:text-bd-gray">info@shishucare.bd</a></span>
+            </div>
+            <div class="flex space-x-2">
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="container mx-auto px-4 bg-bd-light-gray border-b border-bd-gray py-4">
+        <div class="flex justify-between items-center">
+            <a href="index.html" class="text-4xl font-heading text-bd-black">Shishu<span class="text-bd-gray">Care</span></a>
+            <button class="lg:hidden p-2" onclick="toggleMenu()">
+                <i class="fas fa-bars text-2xl text-bd-black"></i>
+            </button>
+            <ul class="hidden lg:flex space-x-8 items-center">
+                <li><a href="index.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Home</a></li>
+                <li><a href="about.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">About</a></li>
+                <li><a href="services.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Services</a></li>
+                <li><a href="programs.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Programs</a></li>
+                <li><a href="events.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Events</a></li>
+                <li class="relative group">
+                    <a href="#" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium flex items-center">Pages <i class="fas fa-chevron-down ml-1"></i></a>
+                    <ul class="absolute hidden group-hover:block bg-bd-white border border-bd-gray rounded shadow-lg mt-2 py-2 min-w-[150px]">
+                        <li><a href="blog.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Blog</a></li>
+                        <li><a href="team.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Team</a></li>
+                        <li><a href="testimonial.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Testimonials</a></li>
+                        <li><a href="404.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">404</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="tel:+880123456789" class="relative group">
+                    <i class="fas fa-phone-alt text-2xl text-bd-black group-hover:scale-110 transition-all duration-300"></i>
+                    <span class="absolute -top-2 left-6 text-xs text-bd-gray opacity-0 group-hover:opacity-100 transition-all duration-300">+880 1-2345-6789</span>
+                </a>
+            </div>
+        </div>
+        <ul id="mobileMenu" class="lg:hidden hidden mt-4 space-y-2 pb-4">
+            <li><a href="index.html" class="block py-2 text-bd-black hover:text-bd-gray">Home</a></li>
+            <li><a href="about.html" class="block py-2 text-bd-black hover:text-bd-gray">About</a></li>
+            <li><a href="services.html" class="block py-2 text-bd-black hover:text-bd-gray">Services</a></li>
+            <li><a href="programs.html" class="block py-2 text-bd-black hover:text-bd-gray">Programs</a></li>
+            <li><a href="events.html" class="block py-2 text-bd-black hover:text-bd-gray">Events</a></li>
+            <li><a href="blog.html" class="block py-2 text-bd-black hover:text-bd-gray">Blog</a></li>
+            <li><a href="team.html" class="block py-2 text-bd-black hover:text-bd-gray">Team</a></li>
+            <li><a href="testimonial.html" class="block py-2 text-bd-black hover:text-bd-gray">Testimonials</a></li>
+            <li><a href="404.html" class="block py-2 text-bd-black hover:text-bd-gray">404</a></li>
+            <li><a href="contact.html" class="block py-2 text-bd-black hover:text-bd-gray">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero/Blog Banner -->
+    <section class="relative h-96 bg-cover bg-center bg-no-repeat bg-bd-gray" style="background-image: url('https://via.placeholder.com/1920x500/000/fff?text=Blog+Insights+from+Dhaka');">
+        <div class="absolute inset-0 bg-bd-black opacity-40"></div>
+        <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-4">
+            <div class="animate-fade-in-up">
+                <h1 class="text-4xl md:text-6xl font-heading mb-4">Our Blog</h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">Timeless advice for Bangladeshi parents: Nurturing joy in Dhaka's hustle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Search & Categories -->
+    <section class="py-12 bg-bd-light-gray">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <input type="text" placeholder="Search posts... (e.g., Bengali parenting tips)" class="flex-1 max-w-md px-4 py-2 border border-bd-gray rounded-full focus:outline-none focus:border-bd-black">
+                <div class="flex space-x-4 text-sm">
+                    <a href="#" class="text-bd-gray hover:text-bd-black transition-all duration-300">All</a>
+                    <a href="#" class="text-bd-gray hover:text-bd-black transition-all duration-300">Parenting</a>
+                    <a href="#" class="text-bd-gray hover:text-bd-black transition-all duration-300">Dhaka Tips</a>
+                    <a href="#" class="text-bd-gray hover:text-bd-black transition-all duration-300">Culture</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="py-20 bg-bd-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in">Latest Stories</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="bg-bd-light-gray rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 animate-slide-in-up">
+                    <img src="https://via.placeholder.com/400x250/000/fff?text=Parenting+in+Dhaka" alt="Parenting in Dhaka" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-bd-gray mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Oct 20, 2025
+                        </div>
+                        <h3 class="text-xl font-medium mb-3">Balancing Work & Play: Tips for Dhaka Parents</h3>
+                        <p class="text-bd-gray mb-4">Navigating traffic and tantrums—practical advice from Shishu Care's educators on creating routine in the city.</p>
+                        <a href="#" class="text-bd-black hover:text-bd-gray font-medium">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <article class="bg-bd-light-gray rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 animate-slide-in-up" style="animation-delay: 0.2s;">
+                    <img src="https://via.placeholder.com/400x250/000/fff?text=Bengali+Lullabies" alt="Bengali Lullabies" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-bd-gray mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Oct 15, 2025
+                        </div>
+                        <h3 class="text-xl font-medium mb-3">The Magic of Bengali Lullabies for Sleep</h3>
+                        <p class="text-bd-gray mb-4">How traditional songs from rural Bengal soothe urban babies—plus playlists for modern moms.</p>
+                        <a href="#" class="text-bd-black hover:text-bd-gray font-medium">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <article class="bg-bd-light-gray rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 animate-slide-in-up" style="animation-delay: 0.4s;">
+                    <img src="https://via.placeholder.com/400x250/000/fff?text=Eid+Crafts" alt="Eid Crafts" class="w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-bd-gray mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Oct 10, 2025
+                        </div>
+                        <h3 class="text-xl font-medium mb-3">DIY Eid Crafts for Little Hands</h3>
+                        <p class="text-bd-gray mb-4">Easy, budget-friendly ideas using Dhaka market finds to celebrate with joy and creativity.</p>
+                        <a href="#" class="text-bd-black hover:text-bd-gray font-medium">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+                <!-- Add more articles as needed -->
+            </div>
+            <div class="text-center mt-12">
+                <div class="flex justify-center space-x-4 text-sm">
+                    <a href="#" class="px-3 py-2 border border-bd-gray rounded hover:bg-bd-light-gray transition-all duration-300">1</a>
+                    <a href="#" class="px-3 py-2 border border-bd-gray rounded hover:bg-bd-light-gray transition-all duration-300">2</a>
+                    <a href="#" class="px-3 py-2 border border-bd-gray rounded hover:bg-bd-light-gray transition-all duration-300">Next</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sidebar Teaser (On Larger Screens) -->
+    <section class="py-20 bg-bd-light-gray hidden lg:block">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-2">
+                    <!-- Main content above fits here, but for blog, it's full-width -->
+                </div>
+                <aside class="bg-bd-white p-6 rounded-lg shadow-md animate-fade-in">
+                    <h3 class="text-xl font-medium mb-4">Subscribe</h3>
+                    <p class="text-bd-gray mb-4">Get Dhaka parenting updates monthly.</p>
+                    <input type="email" placeholder="Your email" class="w-full px-3 py-2 border border-bd-gray rounded mb-2">
+                    <button class="w-full bg-bd-black text-bd-white py-2 rounded hover:bg-bd-gray transition-all duration-300">Subscribe</button>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-bd-black text-bd-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-2xl font-heading mb-4">Shishu Care</h4>
+                    <p class="text-bd-gray">Dhaka's trusted daycare for Bangladeshi families.</p>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Quick Links</h5>
+                    <ul class="space-y-2 text-bd-gray">
+                        <li><a href="about.html" class="hover:text-bd-white">About</a></li>
+                        <li><a href="services.html" class="hover:text-bd-white">Services</a></li>
+                        <li><a href="programs.html" class="hover:text-bd-white">Programs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Events</h5>
+                    <ul class="space-y-2 text-bd-gray">
+                        <li><a href="events.html" class="hover:text-bd-white">Upcoming</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Contact</h5>
+                    <p class="text-bd-gray mb-2"><i class="fas fa-phone mr-2"></i>+880 1-2345-6789</p>
+                    <p class="text-bd-gray"><i class="fas fa-envelope mr-2"></i>info@shishucare.bd</p>
+                </div>
+            </div>
+            <div class="border-t border-bd-gray mt-8 pt-4 text-center text-bd-gray text-sm">
+                <p>&copy; 2025 Shishu Care. Designed with ❤️ in Bangladesh.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" id="backToTop" class="fixed bottom-4 right-4 bg-bd-black text-bd-white p-3 rounded-full text-xl hidden hover:bg-bd-gray transition-all duration-300 z-40">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

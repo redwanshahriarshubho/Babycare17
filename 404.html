@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - Shishu Care | Dhaka Daycare</title>
+    <meta name="description" content="Oops! Page not found. Let's get you back to Shishu Care's home.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bd-black': '#000000',
+                        'bd-white': '#FFFFFF',
+                        'bd-gray': '#4B5563',
+                        'bd-light-gray': '#D1D5DB'
+                    },
+                    fontFamily: {
+                        'heading': ['Fredoka', 'sans-serif'],
+                        'body': ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bd-white text-bd-black font-body antialiased">
+
+    <!-- Spinner -->
+    <div id="spinner" class="fixed inset-0 bg-bd-white flex items-center justify-center z-50 animate-spin-slow">
+        <div class="w-16 h-16 border-4 border-bd-gray border-t-bd-black rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="container mx-auto px-4 border-b border-bd-gray bg-bd-light-gray hidden lg:block py-2 rounded-tr-xl">
+        <div class="flex justify-between items-center">
+            <div class="flex space-x-4 text-sm">
+                <span class="flex items-center"><i class="fas fa-map-marker-alt mr-1 text-bd-gray"></i> <a href="#" class="text-bd-black hover:text-bd-gray">Dhaka, Bangladesh</a></span>
+                <span class="flex items-center"><i class="fas fa-envelope mr-1 text-bd-gray"></i> <a href="mailto:info@shishucare.bd" class="text-bd-black hover:text-bd-gray">info@shishucare.bd</a></span>
+            </div>
+            <div class="flex space-x-2">
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="container mx-auto px-4 bg-bd-light-gray border-b border-bd-gray py-4">
+        <div class="flex justify-between items-center">
+            <a href="index.html" class="text-4xl font-heading text-bd-black">Shishu<span class="text-bd-gray">Care</span></a>
+            <button class="lg:hidden p-2" onclick="toggleMenu()">
+                <i class="fas fa-bars text-2xl text-bd-black"></i>
+            </button>
+            <ul class="hidden lg:flex space-x-8 items-center">
+                <li><a href="index.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Home</a></li>
+                <li><a href="about.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">About</a></li>
+                <li><a href="services.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Services</a></li>
+                <li><a href="programs.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Programs</a></li>
+                <li><a href="events.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Events</a></li>
+                <li class="relative group">
+                    <a href="#" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium flex items-center">Pages <i class="fas fa-chevron-down ml-1"></i></a>
+                    <ul class="absolute hidden group-hover:block bg-bd-white border border-bd-gray rounded shadow-lg mt-2 py-2 min-w-[150px]">
+                        <li><a href="blog.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Blog</a></li>
+                        <li><a href="team.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Team</a></li>
+                        <li><a href="testimonial.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Testimonials</a></li>
+                        <li><a href="404.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">404</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="tel:+880123456789" class="relative group">
+                    <i class="fas fa-phone-alt text-2xl text-bd-black group-hover:scale-110 transition-all duration-300"></i>
+                    <span class="absolute -top-2 left-6 text-xs text-bd-gray opacity-0 group-hover:opacity-100 transition-all duration-300">+880 1-2345-6789</span>
+                </a>
+            </div>
+        </div>
+        <ul id="mobileMenu" class="lg:hidden hidden mt-4 space-y-2 pb-4">
+            <li><a href="index.html" class="block py-2 text-bd-black hover:text-bd-gray">Home</a></li>
+            <li><a href="about.html" class="block py-2 text-bd-black hover:text-bd-gray">About</a></li>
+            <li><a href="services.html" class="block py-2 text-bd-black hover:text-bd-gray">Services</a></li>
+            <li><a href="programs.html" class="block

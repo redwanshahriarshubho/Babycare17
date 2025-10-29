@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shishu Care - Contact Us | Dhaka Daycare</title>
+    <meta name="description" content="Get in touch with Shishu Care in Dhaka: Schedule a visit, ask questions, or enroll your child today.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    'sky-blue': '#0ea5e9',  // Primary accent
+                    'sky-blue-dark': '#0284c7',  // Hover variant
+                    'bd-black': '#000000',
+                    'bd-white': '#FFFFFF',
+                    'bd-gray': '#4B5563',
+                    'bd-light-gray': '#D1D5DB'
+                },
+                fontFamily: {
+                    'heading': ['Fredoka', 'sans-serif'],  // Stylish, bold
+                    'body': ['Montserrat', 'sans-serif']   // Clean, bigger
+                },
+                fontSize: {
+                    'super-big': '3rem',  // For hero titles (bigger!)
+                    'big': '2.5rem'       // Subheadings
+                }
+            }
+        }
+    }
+</script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bd-white text-bd-black font-body antialiased">
+
+    <!-- Spinner -->
+    <div id="spinner" class="fixed inset-0 bg-bd-white flex items-center justify-center z-50 animate-spin-slow">
+        <div class="w-16 h-16 border-4 border-bd-gray border-t-bd-black rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="container mx-auto px-4 border-b border-bd-gray bg-bd-light-gray hidden lg:block py-2 rounded-tr-xl">
+        <div class="flex justify-between items-center">
+            <div class="flex space-x-4 text-sm">
+                <span class="flex items-center"><i class="fas fa-map-marker-alt mr-1 text-bd-gray"></i> <a href="#" class="text-bd-black hover:text-bd-gray">Dhaka, Bangladesh</a></span>
+                <span class="flex items-center"><i class="fas fa-envelope mr-1 text-bd-gray"></i> <a href="mailto:info@shishucare.bd" class="text-bd-black hover:text-bd-gray">info@shishucare.bd</a></span>
+            </div>
+            <div class="flex space-x-2">
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="container mx-auto px-4 bg-bd-light-gray border-b border-bd-gray py-4">
+        <div class="flex justify-between items-center">
+            <a href="index.html" class="text-4xl font-heading text-bd-black">Shishu<span class="text-bd-gray">Care</span></a>
+            <button class="lg:hidden p-2" onclick="toggleMenu()">
+                <i class="fas fa-bars text-2xl text-bd-black"></i>
+            </button>
+            <ul class="hidden lg:flex space-x-8 items-center">
+                <li><a href="index.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Home</a></li>
+                <li><a href="about.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">About</a></li>
+                <li><a href="services.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Services</a></li>
+                <li><a href="programs.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Programs</a></li>
+                <li><a href="events.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Events</a></li>
+                <li class="relative group">
+                    <a href="#" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium flex items-center">Pages <i class="fas fa-chevron-down ml-1"></i></a>
+                    <ul class="absolute hidden group-hover:block bg-bd-white border border-bd-gray rounded shadow-lg mt-2 py-2 min-w-[150px]">
+                        <li><a href="blog.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Blog</a></li>
+                        <li><a href="team.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Team</a></li>
+                        <li><a href="testimonial.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Testimonials</a></li>
+                        <li><a href="404.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">404</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html" class="text-bd-gray font-semibold">Contact</a></li>
+            </ul>
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="tel:+880123456789" class="relative group">
+                    <i class="fas fa-phone-alt text-2xl text-bd-black group-hover:scale-110 transition-all duration-300"></i>
+                    <span class="absolute -top-2 left-6 text-xs text-bd-gray opacity-0 group-hover:opacity-100 transition-all duration-300">+880 1-2345-6789</span>
+                </a>
+            </div>
+        </div>
+        <ul id="mobileMenu" class="lg:hidden hidden mt-4 space-y-2 pb-4">
+            <li><a href="index.html" class="block py-2 text-bd-black hover:text-bd-gray">Home</a></li>
+            <li><a href="about.html" class="block py-2 text-bd-black hover:text-bd-gray">About</a></li>
+            <li><a href="services.html" class="block py-2 text-bd-black hover:text-bd-gray">Services</a></li>
+            <li><a href="programs.html" class="block py-2 text-bd-black hover:text-bd-gray">Programs</a></li>
+            <li><a href="events.html" class="block py-2 text-bd-black hover:text-bd-gray">Events</a></li>
+            <li><a href="blog.html" class="block py-2 text-bd-black hover:text-bd-gray">Blog</a></li>
+            <li><a href="team.html" class="block py-2 text-bd-black hover:text-bd-gray">Team</a></li>
+            <li><a href="testimonial.html" class="block py-2 text-bd-black hover:text-bd-gray">Testimonials</a></li>
+            <li><a href="404.html" class="block py-2 text-bd-black hover:text-bd-gray">404</a></li>
+            <li><a href="contact.html" class="block py-2 text-bd-gray font-semibold">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero/Contact Banner -->
+    <section class="relative h-96 bg-cover bg-center bg-no-repeat bg-bd-gray" style="background-image: url('https://via.placeholder.com/1920x500/000/fff?text=Contact+Us+in+Dhaka');">
+        <div class="absolute inset-0 bg-bd-black opacity-40"></div>
+        <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-4">
+            <div class="animate-fade-in-up">
+                <h1 class="text-4xl md:text-6xl font-heading mb-4">Let's Connect</h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">Ready to start your Shishu Care journey? Reach out—we're here for Dhaka families.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="py-20 bg-bd-light-gray">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center animate-slide-in-left">
+                    <i class="fas fa-map-marker-alt text-4xl text-bd-black mb-4"></i>
+                    <h3 class="text-xl font-medium mb-2">Visit Us</h3>
+                    <p class="text-bd-gray">Road 5, Dhanmondi, Dhaka-1205<br>Bangladesh</p>
+                </div>
+                <div class="text-center animate-slide-in-up">
+                    <i class="fas fa-phone-alt text-4xl text-bd-black mb-4"></i>
+                    <h3 class="text-xl font-medium mb-2">Call Us</h3>
+                    <p class="text-bd-gray">+880 1-2345-6789<br>Mon-Sat, 8AM-6PM</p>
+                </div>
+                <div class="text-center animate-slide-in-right">
+                    <i class="fas fa-envelope text-4xl text-bd-black mb-4"></i>
+                    <h3 class="text-xl font-medium mb-2">Email Us</h3>
+                    <p class="text-bd-gray">info@shishucare.bd<br>Reply within 24 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-20 bg-bd-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in">Send a Message</h2>
+            <form id="contactForm" class="max-w-lg mx-auto space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium mb-2">Name</label>
+                    <input type="text" id="name" required class="w-full px-4 py-2 border border-bd-gray rounded-lg focus:outline-none focus:border-bd-black">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                    <input type="email" id="email" required class="w-full px-4 py-2 border border-bd-gray rounded-lg focus:outline-none focus:border-bd-black">
+                </div>
+                <div>
+                    <label for="phone" class="block text-sm font-medium mb-2">Phone (Optional)</label>
+                    <input type="tel" id="phone" class="w-full px-4 py-2 border border-bd-gray rounded-lg focus:outline-none focus:border-bd-black">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                    <textarea id="message" rows="4" required class="w-full px-4 py-2 border border-bd-gray rounded-lg focus:outline-none focus:border-bd-black"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-bd-black text-bd-white py-3 rounded-lg hover:bg-bd-gray transition-all duration-300 font-medium">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Map Embed (Placeholder - Replace with Real Google Maps) -->
+    <section class="py-20 bg-bd-light-gray">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-heading text-center mb-8 text-bd-black animate-fade-in">Find Us on the Map</h2>
+            <div class="bg-bd-white rounded-lg shadow-md overflow-hidden">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.123456789!2d90.123456789!3d23.123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDA3JzI5LjIiTiA5MMKwMDcnMjguMiJF!5e0!3m2!1sen!2sbd!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-bd-black text-bd-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-2xl font-heading mb-4">Shishu Care</h4>
+                    <p class="text-bd-gray">Dhaka's trusted daycare for Bangladeshi families.</p>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Quick Links</h5>
+                    <ul class="space-y-2 text-bd-gray">
+                        <li><a href="about.html" class="hover:text-bd-white">About</a></li>
+                        <li><a href="services.html" class="hover:text-bd-white">Services</a></li>
+                        <li><a href="programs.html" class="hover:text-bd-white">Programs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Events</h5>
+                    <ul class="space-y-2 text-bd-gray">
+                        <li><a href="events.html" class="hover:text-bd-white">Upcoming</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-medium mb-4">Contact</h5>
+                    <p class="text-bd-gray mb-2"><i class="fas fa-phone mr-2"></i>+8801401445752</p>
+                    <p class="text-bd-gray"><i class="fas fa-envelope mr-2"></i>info@shishucare.bd</p>
+                </div>
+            </div>
+            <div class="border-t border-bd-gray mt-8 pt-4 text-center text-bd-gray text-sm">
+                <p>&copy; 2025 Shishu Care. Designed with ❤️ in Bangladesh.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" id="backToTop" class="fixed bottom-4 right-4 bg-bd-black text-bd-white p-3 rounded-full text-xl hidden hover:bg-bd-gray transition-all duration-300 z-40">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            if (name && email) {
+                alert('Thank you, ' + name + '! Your message has been sent. We\'ll reply soon.');
+                this.reset();
+            }
+        });
+    </script>
+</body>
+</html>
