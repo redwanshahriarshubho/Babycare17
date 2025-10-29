@@ -13,30 +13,32 @@
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-<script>
-    tailwind.config = {
-        theme: {
-            extend: {
-                colors: {
-                    'sky-blue': '#0ea5e9',  // Primary accent
-                    'sky-blue-dark': '#0284c7',  // Hover variant
-                    'bd-black': '#000000',
-                    'bd-white': '#FFFFFF',
-                    'bd-gray': '#4B5563',
-                    'bd-light-gray': '#D1D5DB'
-                },
-                fontFamily: {
-                    'heading': ['Fredoka', 'sans-serif'],  // Stylish, bold
-                    'body': ['Montserrat', 'sans-serif']   // Clean, bigger
-                },
-                fontSize: {
-                    'super-big': '3rem',  // For hero titles (bigger!)
-                    'big': '2.5rem'       // Subheadings
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sky-blue': '#0ea5e9',
+                        'sky-blue-dark': '#0284c7',
+                        'green': '#10b981',
+                        'orange': '#f97316',
+                        'bd-black': '#000000',
+                        'bd-white': '#FFFFFF',
+                        'bd-gray': '#4B5563',
+                        'bd-light-gray': '#D1D5DB'
+                    },
+                    fontFamily: {
+                        'heading': ['Fredoka', 'sans-serif'],
+                        'body': ['Montserrat', 'sans-serif']
+                    },
+                    fontSize: {
+                        'super-big': '3rem',
+                        'big': '2.5rem'
+                    }
                 }
             }
         }
-    }
-</script>
+    </script>
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -48,21 +50,21 @@
 
     <!-- Spinner -->
     <div id="spinner" class="fixed inset-0 bg-bd-white flex items-center justify-center z-50 animate-spin-slow">
-        <div class="w-16 h-16 border-4 border-bd-gray border-t-bd-black rounded-full animate-spin"></div>
+        <div class="w-16 h-16 border-4 border-bd-gray border-t-green-500 lg:border-t-sky-blue rounded-full animate-spin"></div>
     </div>
 
     <!-- Topbar -->
-    <div class="container mx-auto px-4 border-b border-bd-gray bg-bd-light-gray hidden lg:block py-2 rounded-tr-xl">
+    <div class="container mx-auto px-4 border-b border-bd-gray bg-green-500 lg:bg-sky-blue text-bd-white hidden lg:block py-2 rounded-tr-xl">
         <div class="flex justify-between items-center">
             <div class="flex space-x-4 text-sm">
-                <span class="flex items-center"><i class="fas fa-map-marker-alt mr-1 text-bd-gray"></i> <a href="#" class="text-bd-black hover:text-bd-gray">Dhaka, Bangladesh</a></span>
-                <span class="flex items-center"><i class="fas fa-envelope mr-1 text-bd-gray"></i> <a href="mailto:info@shishucare.bd" class="text-bd-black hover:text-bd-gray">info@shishucare.bd</a></span>
+                <span class="flex items-center"><i class="fas fa-map-marker-alt mr-1"></i> <a href="#" class="text-bd-white hover:text-orange-500">Dhaka, Bangladesh</a></span>
+                <span class="flex items-center"><i class="fas fa-envelope mr-1"></i> <a href="mailto:info@shishucare.bd" class="text-bd-white hover:text-orange-500">info@shishucare.bd</a></span>
             </div>
             <div class="flex space-x-2">
-                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-facebook-f"></i></a>
-                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-twitter"></i></a>
-                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-bd-gray hover:text-bd-black transition-all duration-300"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-green-600 lg:text-sky-blue hover:text-orange-500 transition-all duration-300 hover-scale"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-green-600 lg:text-sky-blue hover:text-orange-500 transition-all duration-300 hover-scale"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-green-600 lg:text-sky-blue hover:text-orange-500 transition-all duration-300 hover-scale"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-8 h-8 bg-bd-white rounded-full flex items-center justify-center text-green-600 lg:text-sky-blue hover:text-orange-500 transition-all duration-300 hover-scale"><i class="fab fa-linkedin-in"></i></a>
             </div>
         </div>
     </div>
@@ -70,45 +72,45 @@
     <!-- Navbar -->
     <nav class="container mx-auto px-4 bg-bd-light-gray border-b border-bd-gray py-4">
         <div class="flex justify-between items-center">
-            <a href="index.html" class="text-4xl font-heading text-bd-black">Shishu<span class="text-bd-gray">Care</span></a>
-            <button class="lg:hidden p-2" onclick="toggleMenu()">
+            <a href="index.html" class="text-4xl font-heading text-bd-black">Shishu<span class="text-green-600 lg:text-sky-blue">Care</span></a>
+            <button class="lg:hidden p-2 hover:text-orange-500" onclick="toggleMenu()">
                 <i class="fas fa-bars text-2xl text-bd-black"></i>
             </button>
             <ul class="hidden lg:flex space-x-8 items-center">
-                <li><a href="index.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Home</a></li>
-                <li><a href="about.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">About</a></li>
-                <li><a href="services.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Services</a></li>
-                <li><a href="programs.html" class="text-bd-gray font-semibold">Programs</a></li>
-                <li><a href="events.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Events</a></li>
+                <li><a href="index.html" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium hover-glow">Home</a></li>
+                <li><a href="about.html" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium hover-glow">About</a></li>
+                <li><a href="services.html" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium hover-glow">Services</a></li>
+                <li><a href="programs.html" class="text-green-600 lg:text-sky-blue font-semibold">Programs</a></li>
+                <li><a href="events.html" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium hover-glow">Events</a></li>
                 <li class="relative group">
-                    <a href="#" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium flex items-center">Pages <i class="fas fa-chevron-down ml-1"></i></a>
+                    <a href="#" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium flex items-center hover-glow">Pages <i class="fas fa-chevron-down ml-1"></i></a>
                     <ul class="absolute hidden group-hover:block bg-bd-white border border-bd-gray rounded shadow-lg mt-2 py-2 min-w-[150px]">
-                        <li><a href="blog.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Blog</a></li>
-                        <li><a href="team.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Team</a></li>
-                        <li><a href="testimonial.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">Testimonials</a></li>
-                        <li><a href="404.html" class="block px-4 py-2 text-bd-black hover:bg-bd-light-gray">404</a></li>
+                        <li><a href="blog.html" class="block px-4 py-2 text-bd-black hover:bg-green-100 lg:hover:bg-blue-100 hover:text-orange-500">Blog</a></li>
+                        <li><a href="team.html" class="block px-4 py-2 text-bd-black hover:bg-green-100 lg:hover:bg-blue-100 hover:text-orange-500">Team</a></li>
+                        <li><a href="testimonial.html" class="block px-4 py-2 text-bd-black hover:bg-green-100 lg:hover:bg-blue-100 hover:text-orange-500">Testimonials</a></li>
+                        <li><a href="404.html" class="block px-4 py-2 text-bd-black hover:bg-green-100 lg:hover:bg-blue-100 hover:text-orange-500">404</a></li>
                     </ul>
                 </li>
-                <li><a href="contact.html" class="text-bd-black hover:text-bd-gray transition-all duration-300 font-medium">Contact</a></li>
+                <li><a href="contact.html" class="text-bd-black hover:text-orange-500 transition-all duration-300 font-medium hover-glow">Contact</a></li>
             </ul>
             <div class="hidden lg:flex items-center space-x-4">
-                <a href="tel:+880123456789" class="relative group">
+                <a href="tel:+880123456789" class="relative group hover:text-orange-500">
                     <i class="fas fa-phone-alt text-2xl text-bd-black group-hover:scale-110 transition-all duration-300"></i>
                     <span class="absolute -top-2 left-6 text-xs text-bd-gray opacity-0 group-hover:opacity-100 transition-all duration-300">+880 1-2345-6789</span>
                 </a>
             </div>
         </div>
         <ul id="mobileMenu" class="lg:hidden hidden mt-4 space-y-2 pb-4">
-            <li><a href="index.html" class="block py-2 text-bd-black hover:text-bd-gray">Home</a></li>
-            <li><a href="about.html" class="block py-2 text-bd-black hover:text-bd-gray">About</a></li>
-            <li><a href="services.html" class="block py-2 text-bd-black hover:text-bd-gray">Services</a></li>
-            <li><a href="programs.html" class="block py-2 text-bd-gray font-semibold">Programs</a></li>
-            <li><a href="events.html" class="block py-2 text-bd-black hover:text-bd-gray">Events</a></li>
-            <li><a href="blog.html" class="block py-2 text-bd-black hover:text-bd-gray">Blog</a></li>
-            <li><a href="team.html" class="block py-2 text-bd-black hover:text-bd-gray">Team</a></li>
-            <li><a href="testimonial.html" class="block py-2 text-bd-black hover:text-bd-gray">Testimonials</a></li>
-            <li><a href="404.html" class="block py-2 text-bd-black hover:text-bd-gray">404</a></li>
-            <li><a href="contact.html" class="block py-2 text-bd-black hover:text-bd-gray">Contact</a></li>
+            <li><a href="index.html" class="block py-2 text-bd-black hover:text-orange-500">Home</a></li>
+            <li><a href="about.html" class="block py-2 text-bd-black hover:text-orange-500">About</a></li>
+            <li><a href="services.html" class="block py-2 text-bd-black hover:text-orange-500">Services</a></li>
+            <li><a href="programs.html" class="block py-2 text-green-600 lg:text-sky-blue font-semibold">Programs</a></li>
+            <li><a href="events.html" class="block py-2 text-bd-black hover:text-orange-500">Events</a></li>
+            <li><a href="blog.html" class="block py-2 text-bd-black hover:text-orange-500">Blog</a></li>
+            <li><a href="team.html" class="block py-2 text-bd-black hover:text-orange-500">Team</a></li>
+            <li><a href="testimonial.html" class="block py-2 text-bd-black hover:text-orange-500">Testimonials</a></li>
+            <li><a href="404.html" class="block py-2 text-bd-black hover:text-orange-500">404</a></li>
+            <li><a href="contact.html" class="block py-2 text-bd-black hover:text-orange-500">Contact</a></li>
         </ul>
     </nav>
 
@@ -117,84 +119,84 @@
         <div class="absolute inset-0 bg-bd-black opacity-40"></div>
         <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-4">
             <div class="animate-fade-in-up">
-                <h1 class="text-4xl md:text-6xl font-heading mb-4">Our Programs</h1>
+                <h1 class="text-4xl md:text-super-big font-heading mb-4">Our Programs</h1>
                 <p class="text-lg md:text-xl max-w-2xl mx-auto">Fun, educational journeys inspired by Bangladesh's rich heritage, designed for curious Dhaka kids.</p>
             </div>
         </div>
     </section>
 
-    <!-- Programs Overview (Accordion-Style Cards with Schedule) -->
+    <!-- Programs Overview -->
     <section class="py-20 bg-bd-light-gray">
         <div class="container mx-auto px-4">
-            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in">Explore Our Daily Adventures</h2>
+            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in-up">Explore Our Daily Adventures</h2>
             <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-slide-in-left">
-                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-book-open mr-2 text-bd-black"></i>Bengali Storytime</h3>
+                <div class="bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-slide-in-left hover-scale">
+                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-book-open mr-2 text-green-600 lg:text-sky-blue"></i>Bengali Storytime</h3>
                     <p class="text-bd-gray mb-4">Immerse in tales from Tagore and folk legends, sparking imagination and language skills.</p>
                     <ul class="space-y-2 text-sm text-bd-gray mb-4">
                         <li><strong>Age:</strong> 2-5 years</li>
                         <li><strong>Schedule:</strong> Mon-Wed, 10-11 AM</li>
                         <li><strong>Duration:</strong> 1 hour</li>
                     </ul>
-                    <a href="contact.html" class="text-bd-black hover:text-bd-gray">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
+                    <a href="contact.html" class="text-bd-black hover:text-orange-500 hover-glow">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
                 </div>
-                <div class="bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-slide-in-right">
-                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-palette mr-2 text-bd-black"></i>Cultural Arts & Crafts</h3>
+                <div class="bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-slide-in-right hover-scale">
+                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-palette mr-2 text-green-600 lg:text-sky-blue"></i>Cultural Arts & Crafts</h3>
                     <p class="text-bd-gray mb-4">Create Nakshi Kantha-inspired art and Pohela Boishakh decorations with eco-friendly materials.</p>
                     <ul class="space-y-2 text-sm text-bd-gray mb-4">
                         <li><strong>Age:</strong> 3-6 years</li>
                         <li><strong>Schedule:</strong> Thu-Fri, 2-3 PM</li>
                         <li><strong>Duration:</strong> 1 hour</li>
                     </ul>
-                    <a href="contact.html" class="text-bd-black hover:text-bd-gray">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
+                    <a href="contact.html" class="text-bd-black hover:text-orange-500 hover-glow">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
                 </div>
-                <div class="md:col-span-2 bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-slide-in-up" style="animation-delay: 0.2s;">
-                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-gamepad mr-2 text-bd-black"></i>Outdoor Exploration</h3>
+                <div class="md:col-span-2 bg-bd-white p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 animate-fade-in-delay hover-scale" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-medium mb-4 flex items-center"><i class="fas fa-gamepad mr-2 text-green-600 lg:text-sky-blue"></i>Outdoor Exploration</h3>
                     <p class="text-bd-gray mb-4">Active play with traditional games like Hadudu and nature walks in our Dhaka garden, promoting health and teamwork.</p>
                     <ul class="space-y-2 text-sm text-bd-gray mb-4">
                         <li><strong>Age:</strong> All ages</li>
                         <li><strong>Schedule:</strong> Daily, 4-5 PM (weather permitting)</li>
                         <li><strong>Duration:</strong> 1 hour</li>
                     </ul>
-                    <a href="contact.html" class="text-bd-black hover:text-bd-gray">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
+                    <a href="contact.html" class="text-bd-black hover:text-orange-500 hover-glow">Sign Up <i class="fas fa-arrow-right ml-1"></i></a>
                 </div>
             </div>
             <div class="text-center mt-12">
                 <p class="text-xl text-bd-gray mb-6">Programs are flexible—mix and match to fit your child's rhythm. Includes progress reports in Bangla/English.</p>
-                <a href="contact.html" class="text-bd-black hover:text-bd-gray text-lg font-medium">View Full Schedule <i class="fas fa-arrow-right ml-2"></i></a>
+                <a href="contact.html" class="text-bd-black hover:text-orange-500 text-lg font-medium hover-glow">View Full Schedule <i class="fas fa-arrow-right ml-2"></i></a>
             </div>
         </div>
     </section>
 
-    <!-- Program Timeline (Horizontal Scrollable on Mobile) -->
+    <!-- Program Timeline -->
     <section class="py-20 bg-bd-white">
         <div class="container mx-auto px-4">
-            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in">A Day in Our World</h2>
+            <h2 class="text-4xl font-heading text-center mb-12 text-bd-black animate-fade-in-up">A Day in Our World</h2>
             <div class="overflow-x-auto whitespace-nowrap">
                 <div class="inline-flex space-x-4">
-                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-left">
+                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-left hover-scale">
                         <div class="text-2xl font-bold mb-2">8:00 AM</div>
-                        <i class="fas fa-coffee text-3xl mb-2"></i>
+                        <i class="fas fa-coffee text-3xl mb-2 text-green-600 lg:text-sky-blue"></i>
                         <p class="text-sm text-bd-gray">Breakfast Circle</p>
                     </div>
-                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-up">
+                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-up hover-scale">
                         <div class="text-2xl font-bold mb-2">9:00 AM</div>
-                        <i class="fas fa-book text-3xl mb-2"></i>
+                        <i class="fas fa-book text-3xl mb-2 text-green-600 lg:text-sky-blue"></i>
                         <p class="text-sm text-bd-gray">Learning Hour</p>
                     </div>
-                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-right">
+                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-right hover-scale">
                         <div class="text-2xl font-bold mb-2">12:00 PM</div>
-                        <i class="fas fa-utensils text-3xl mb-2"></i>
+                        <i class="fas fa-utensils text-3xl mb-2 text-green-600 lg:text-sky-blue"></i>
                         <p class="text-sm text-bd-gray">Bengali Lunch</p>
                     </div>
-                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-left">
+                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-left hover-scale">
                         <div class="text-2xl font-bold mb-2">3:00 PM</div>
-                        <i class="fas fa-child text-3xl mb-2"></i>
+                        <i class="fas fa-child text-3xl mb-2 text-green-600 lg:text-sky-blue"></i>
                         <p class="text-sm text-bd-gray">Free Play</p>
                     </div>
-                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-up">
+                    <div class="inline-block w-48 text-center bg-bd-light-gray p-4 rounded-lg animate-slide-in-up hover-scale">
                         <div class="text-2xl font-bold mb-2">5:00 PM</div>
-                        <i class="fas fa-home text-3xl mb-2"></i>
+                        <i class="fas fa-home text-3xl mb-2 text-green-600 lg:text-sky-blue"></i>
                         <p class="text-sm text-bd-gray">Pick-Up Time</p>
                     </div>
                 </div>
@@ -213,15 +215,15 @@
                 <div>
                     <h5 class="font-medium mb-4">Quick Links</h5>
                     <ul class="space-y-2 text-bd-gray">
-                        <li><a href="about.html" class="hover:text-bd-white">About</a></li>
-                        <li><a href="services.html" class="hover:text-bd-white">Services</a></li>
-                        <li><a href="programs.html" class="hover:text-bd-white">Programs</a></li>
+                        <li><a href="about.html" class="hover:text-orange-500">About</a></li>
+                        <li><a href="services.html" class="hover:text-orange-500">Services</a></li>
+                        <li><a href="programs.html" class="hover:text-orange-500">Programs</a></li>
                     </ul>
                 </div>
                 <div>
                     <h5 class="font-medium mb-4">Events</h5>
                     <ul class="space-y-2 text-bd-gray">
-                        <li><a href="events.html" class="hover:text-bd-white">Upcoming</a></li>
+                        <li><a href="events.html" class="hover:text-orange-500">Upcoming</a></li>
                     </ul>
                 </div>
                 <div>
@@ -237,7 +239,7 @@
     </footer>
 
     <!-- Back to Top -->
-    <a href="#" id="backToTop" class="fixed bottom-4 right-4 bg-bd-black text-bd-white p-3 rounded-full text-xl hidden hover:bg-bd-gray transition-all duration-300 z-40">
+    <a href="#" id="backToTop" class="fixed bottom-4 right-4 bg-bd-black text-bd-white p-3 rounded-full text-xl hidden hover:bg-orange-500 transition-all duration-300 z-40 hover-scale">
         <i class="fas fa-arrow-up"></i>
     </a>
 
