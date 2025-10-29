@@ -53,3 +53,10 @@
 /* Orange hover global */
 *:hover { transition: all 0.3s ease; }
 a:hover, button:hover { color: #f97316 !important; }
+
+/* Global font size boost for bigger text everywhere */
+body { font-size: 1.125rem; }
+h1 { font-size: 4rem; }
+h2 { font-size: 3rem; }
+h3 { font-size: 2rem; }
+p { font-size: 1.25rem; line-height: 1.6; }
